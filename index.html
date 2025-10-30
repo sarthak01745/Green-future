@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nalbari Green Futures - Sustainable Agriculture Initiative</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1605000797499-95a51c5269ae?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1471&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 90vh;
+        }
+        
+        .impact-card {
+            transition: transform 0.3s ease;
+        }
+        
+        .impact-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .module-card {
+            transition: all 0.3s ease;
+        }
+        
+        .module-card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .testimonial-card {
+            transition: all 0.3s ease;
+        }
+        
+        .testimonial-card:hover {
+            transform: scale(1.02);
+        }
+        
+        .nav-link {
+            position: relative;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #4CAF50;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .active::after {
+            width: 100%;
+        }
+        .nap{
+
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-4">
+                    <img src="logo.jpg" alt="Nalbari Green Futures Logo" class="h-12">
+                    <span class="text-xl font-bold text-green-700">Nalbari Green Futures</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link text-gray-800 hover:text-green-600 active">Home</a>
+                    <a href="#about" class="nav-link text-gray-800 hover:text-green-600">About</a>
+                    <a href="#model" class="nav-link text-gray-800 hover:text-green-600">Our Model</a>
+                    <a href="#impact" class="nav-link text-gray-800 hover:text-green-600">Impact</a>
+                    <a href="#involve" class="nav-link text-gray-800 hover:text-green-600">Get Involved</a>
+                    <a href="#resources" class="nav-link text-gray-800 hover:text-green-600">Resources</a>
+                </div>
+                <button class="md:hidden focus:outline-none">
+                    <i class="fas fa-bars text-2xl text-gray-700"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero flex items-center justify-center text-white">
+        <div class="text-center px-4">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">From Waste to Wealth: Growing a Resilient Nalbari</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">Empowering Assam's farming communities with sustainable agriculture to build a prosperous, self-sufficient future.</p>
+            <a href="#model" class="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-8 rounded-full text-lg transition duration-300 inline-block">Discover Our Model</a>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">Transforming Agriculture in Nalbari</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="p-6">
+                        <div class="bg-green-100 p-4 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-exclamation-triangle text-green-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">The Challenge</h3>
+                        <p class="text-gray-600">Farmers in Nalbari face declining soil fertility, limited income sources, and agricultural waste management issues, trapping them in a cycle of poverty.</p>
+                    </div>
+                    <div class="p-6">
+                        <div class="bg-green-100 p-4 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-lightbulb text-green-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">Our Solution</h3>
+                        <p class="text-gray-600">An integrated closed-loop system that transforms agricultural waste into valuable resources through vermicomposting, mushroom cultivation, and agroforestry.</p>
+                    </div>
+                    <div class="p-6">
+                        <div class="bg-green-100 p-4 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-chart-line text-green-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">The Impact</h3>
+                        <p class="text-gray-600">Diversified income streams, restored soil health, empowered communities, and a sustainable model that can be replicated across Assam.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact at a Glance -->
+    <section class="py-16 bg-green-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Our Impact at a Glance</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="impact-card bg-white p-6 rounded-lg shadow-md text-center">
+                    <div class="bg-green-100 p-4 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-users text-green-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold text-green-600 mb-2">127</h3>
+                    <p class="text-gray-600 font-medium">Families Empowered</p>
+                </div>
+                <div class="impact-card bg-white p-6 rounded-lg shadow-md text-center">
+                    <div class="bg-green-100 p-4 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-rupee-sign text-green-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold text-green-600 mb-2">68%</h3>
+                    <p class="text-gray-600 font-medium">Income Increase</p>
+                </div>
+                <div class="impact-card bg-white p-6 rounded-lg shadow-md text-center">
+                    <div class="bg-green-100 p-4 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-leaf text-green-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold text-green-600 mb-2">42</h3>
+                    <p class="text-gray-600 font-medium">Tons Waste Recycled</p>
+                </div>
+                <div class="impact-card bg-white p-6 rounded-lg shadow-md text-center">
+                    <div class="bg-green-100 p-4 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-mushroom text-green-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold text-green-600 mb-2">1,250</h3>
+                    <p class="text-gray-600 font-medium">kg Mushrooms Harvested</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- About Us Section -->
+    <section id="about" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">About Nalbari Green Futures</h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="mb-12">
+                    <h3 class="text-2xl font-semibold text-green-700 mb-4">Our Mission & Vision</h3>
+                    <div class="bg-white p-6 rounded-lg shadow-sm mb-6">
+                        <h4 class="text-xl font-medium mb-2 flex items-center">
+                            <i class="fas fa-bullseye text-green-600 mr-3"></i> Mission
+                        </h4>
+                        <p class="text-gray-700">"To empower the farming communities of Nalbari, Assam, with the knowledge and tools for sustainable agriculture, fostering economic resilience and ecological restoration."</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm">
+                        <h4 class="text-xl font-medium mb-2 flex items-center">
+                            <i class="fas fa-eye text-green-600 mr-3"></i> Vision
+                        </h4>
+                        <p class="text-gray-700">"A future where every farmer in Nalbari is self-sufficient, prosperous, and a steward of a healthy environment."</p>
+                    </div>
+                </div>
+                
+                <div class="mb-12">
+                    <h3 class="text-2xl font-semibold text-green-700 mb-4">Our Story</h3>
+                    <div class="bg-white p-6 rounded-lg shadow-sm">
+                        <p class="text-gray-700 mb-4">The Nalbari Green Futures initiative began in 2021 as a partnership between local farmers and The Green Globe NGO. After extensive community consultations, we identified the pressing need for sustainable solutions to agricultural waste and declining soil fertility.</p>
+                        <p class="text-gray-700">Starting with just 5 pilot families, our integrated model has now expanded to benefit over 120 households across Nalbari district, creating a replicable blueprint for sustainable rural development.</p>
+                    </div>
+                </div>
+                
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Model Section -->
+    <section id="model" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-4">Our Integrated Sustainable Model</h2>
+            <p class="text-center text-gray-600 max-w-2xl mx-auto mb-12">A closed-loop system that transforms agricultural waste into valuable resources and diversified income streams.</p>
+            
+            <div class="max-w-4xl mx-auto mb-16">
+                <img src="System flowchart.jpg" alt="System Flowchart" class="w-full rounded-lg shadow-md">
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="module-card bg-green-50 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-green-600 text-white p-3 rounded-full mr-4">
+                            <i class="fas fa-worm text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold">Vermicompost Unit</h3>
+                    </div>
+                    <p class="text-gray-700 mb-4">Transforms agricultural waste into nutrient-rich compost using earthworms, improving soil fertility while managing waste sustainably.</p>
+                    <div class="grid grid-cols-2 gap-2 mb-4">
+                        <img src="binandtrowel.jpg" alt="Worm Bin" class="rounded">
+                        <img src="GettyImages-1423388554-2dc0d71d8cd342a985be5f92cdb37047.jpg" alt="Compost" class="rounded">
+                    </div>
+                    <a href="https://youtu.be/DNWThsoIYbI?si=i6nbjjifIfw0R3Sn" class="text-green-600 font-medium inline-flex items-center">
+                        Watch Process Video <i class="fas fa-arrow-right ml-2"></i>
+                        
+                    </a>
+                </div>
+                
+                <div class="module-card bg-green-50 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-green-600 text-white p-3 rounded-full mr-4">
+                            <i class="fas fa-mushroom text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold">Mushroom Cultivation</h3>
+                    </div>
+                    <p class="text-gray-700 mb-4">Uses agricultural byproducts as substrate to grow high-value oyster mushrooms, creating an additional income source for farmers.</p>
+                    <div class="grid grid-cols-2 gap-2 mb-4">
+                        <img src="9c17b038626c0d1daadbe1ab36e044af.jpg" alt="Mushroom Bags" class="rounded">
+                        <img src="photo_2021-03-02_18-14-55_480x480.jpg" alt="Harvest" class="rounded">
+                    </div>
+                    <a href="GUIDE TO DO MUSHROOM FARMING.pdf" download="GUIDE TO DO MUSHROOM FARMING.pdf"  class="text-green-600 font-medium inline-flex items-center">
+                        Download Guide <i class="fas fa-download ml-2"></i>
+                        
+                    </a>
+                </div>
+                
+                <div class="module-card bg-green-50 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-green-600 text-white p-3 rounded-full mr-4">
+                            <i class="fas fa-tree text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold">Integrated Agroforestry</h3>
+                    </div>
+                    <p class="text-gray-700 mb-4">Multi-story cropping system with Napier grass barriers, fruit trees, and vegetables maximizes land productivity while preventing soil erosion.</p>
+                    <div class="grid grid-cols-2 gap-2 mb-4">
+                        <img src="super-napier-stems.jpg" alt="Napier Grass" class="rounded">
+                        <img src="images.jpeg" alt="Orchard" class="rounded">
+                    </div>
+                    <a href="#" class="text-green-600 font-medium inline-flex items-center">
+                        View Diagram <i class="fas fa-expand ml-2"></i>
+                    </a>
+                </div>
+                
+                <div class="module-card bg-green-50 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-green-600 text-white p-3 rounded-full mr-4">
+                            <i class="fas fa-graduation-cap text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold">Community Knowledge Hub</h3>
+                    </div>
+                    <p class="text-gray-700 mb-4">Regular training sessions and workshops equip farmers with sustainable techniques and business skills for long-term success.</p>
+                    <div class="grid grid-cols-2 gap-2 mb-4">
+                        <img src="https://via.placeholder.com/150?text=Training" alt="Training" class="rounded">
+                        <img src="https://via.placeholder.com/150?text=Workshop" alt="Workshop" class="rounded">
+                    </div>
+                    <a href="#" class="text-green-600 font-medium inline-flex items-center">
+                        Upcoming Events <i class="fas fa-calendar-alt ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer Section -->
+    <footer class="bg-green-800 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Contact Us</h3>
+                    <p class="mb-2"><i class="fas fa-phone-alt mr-2"></i> +91 9876543210</p>
+                    <p class="mb-2"><i class="fas fa-envelope mr-2"></i> nalbarigreenfutures@gmail.com</p>
+                    <p><i class="fab fa-facebook mr-2"></i> facebook.com/nalbarigreenfutures</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Our Address</h3>
+                    <p><i class="fas fa-map-marker-alt mr-2"></i> Nalbari Green Futures</p>
+                    <p class="ml-6">Main Road, Nalbari</p>
+                    <p class="ml-6">Assam, India - 781335</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#model" class="hover:text-green-300">Our Model</a></li>
+                        <li><a href="#impact" class="hover:text-green-300">Impact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-green-700 mt-8 pt-8 text-center">
+                <p>&copy; 2023 Nalbari Green Futures. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</html>
